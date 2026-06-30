@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ваш Продукт — современное решение для вашего бизнеса. Быстрый старт, простота и результат." />
+    <title>Ваш Продукт — лендинг</title>
+  </head>
+  <body class="antialiased">
+    <!-- Шапка -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="#" class="flex items-center gap-2 text-lg font-bold text-white">
+          <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold">ВП</span>
+          Ваш Продукт
+        </a>
+
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="#features" class="text-sm text-slate-400 transition-colors hover:text-white">Возможности</a>
+          <a href="#how-it-works" class="text-sm text-slate-400 transition-colors hover:text-white">Как это работает</a>
+          <a href="#cta" class="btn-primary rounded-lg px-4 py-2 text-sm font-medium text-white">Оставить заявку</a>
+        </div>
+
+        <button
+          id="menu-btn"
+          class="flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--color-border)] text-slate-300 md:hidden"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobile-menu" class="hidden border-t border-[var(--color-border)] bg-[var(--color-surface-raised)] px-6 py-4 md:hidden">
+        <div class="flex flex-col gap-4">
+          <a href="#features" class="text-sm text-slate-300 hover:text-white">Возможности</a>
+          <a href="#how-it-works" class="text-sm text-slate-300 hover:text-white">Как это работает</a>
+          <a href="#cta" class="btn-primary rounded-lg px-4 py-2 text-center text-sm font-medium text-white">Оставить заявку</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero-glow relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+        <div class="mx-auto max-w-6xl px-6 text-center">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-4 py-1.5 text-sm text-indigo-300">
+            <span class="h-1.5 w-1.5 rounded-full bg-indigo-400"></span>
+            Новое решение для вашего бизнеса
+          </div>
+
+          <h1 class="mx-auto max-w-4xl text-4xl font-bold leading-tight tracking-tight text-white md:text-6xl">
+            <span class="gradient-text">Ваш Продукт</span> — всё, что нужно для быстрого старта
+          </h1>
+
+          <p class="mx-auto mt-6 max-w-2xl text-lg text-slate-400 md:text-xl">
+            Простое и эффективное решение, которое помогает достигать результатов быстрее.
+            Замените этот текст на описание вашего продукта или услуги.
+          </p>
+
+          <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="#cta" class="btn-primary w-full rounded-xl px-8 py-3.5 text-base font-semibold text-white sm:w-auto">
+              Оставить заявку
+            </a>
+            <a href="#features" class="btn-secondary w-full rounded-xl border border-[var(--color-border)] px-8 py-3.5 text-base font-semibold text-slate-300 sm:w-auto">
+              Узнать больше
+            </a>
+          </div>
+
+          <div class="mx-auto mt-16 max-w-3xl rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-raised)] p-1 shadow-2xl shadow-indigo-500/10">
+            <div class="rounded-xl bg-[var(--color-surface-card)] p-8 md:p-12">
+              <div class="grid grid-cols-3 gap-6 text-center">
+                <div>
+                  <div class="text-2xl font-bold text-white md:text-3xl">10×</div>
+                  <div class="mt-1 text-xs text-slate-500 md:text-sm">быстрее старт</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-white md:text-3xl">500+</div>
+                  <div class="mt-1 text-xs text-slate-500 md:text-sm">довольных клиентов</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-white md:text-3xl">24/7</div>
+                  <div class="mt-1 text-xs text-slate-500 md:text-sm">поддержка</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="py-20 md:py-28">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="text-center">
+            <h2 class="text-3xl font-bold text-white md:text-4xl">Почему выбирают нас</h2>
+            <p class="mx-auto mt-4 max-w-2xl text-slate-400">
+              Три ключевых преимущества, которые отличают нас от конкурентов.
+            </p>
+          </div>
+
+          <div class="mt-14 grid gap-6 md:grid-cols-3">
+            <article class="card-hover rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-raised)] p-8">
+              <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-400">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Быстрый старт</h3>
+              <p class="mt-3 text-slate-400 leading-relaxed">
+                Начните работу за несколько минут — без сложной настройки и долгого обучения.
+              </p>
+            </article>
+
+            <article class="card-hover rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-raised)] p-8">
+              <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-violet-500/15 text-violet-400">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Надёжность</h3>
+              <p class="mt-3 text-slate-400 leading-relaxed">
+                Стабильная работа и защита данных — вы можете сосредоточиться на главном.
+              </p>
+            </article>
+
+            <article class="card-hover rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-raised)] p-8">
+              <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold text-white">Рост результатов</h3>
+              <p class="mt-3 text-slate-400 leading-relaxed">
+                Инструменты и аналитика, которые помогают масштабировать ваш бизнес.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section id="how-it-works" class="border-y border-[var(--color-border)] bg-[var(--color-surface-raised)] py-20 md:py-28">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="text-center">
+            <h2 class="text-3xl font-bold text-white md:text-4xl">Как это работает</h2>
+            <p class="mx-auto mt-4 max-w-2xl text-slate-400">
+              Три простых шага от заявки до результата.
+            </p>
+          </div>
+
+          <div class="mt-14 grid gap-8 md:grid-cols-3">
+            <div class="relative text-center">
+              <div class="step-number mx-auto flex h-14 w-14 items-center justify-center rounded-2xl text-xl font-bold text-white">1</div>
+              <h3 class="mt-6 text-lg font-semibold text-white">Оставьте заявку</h3>
+              <p class="mt-3 text-slate-400">
+                Заполните форму или напишите нам — мы свяжемся с вами в течение дня.
+              </p>
+            </div>
+
+            <div class="relative text-center">
+              <div class="step-number mx-auto flex h-14 w-14 items-center justify-center rounded-2xl text-xl font-bold text-white">2</div>
+              <h3 class="mt-6 text-lg font-semibold text-white">Получите консультацию</h3>
+              <p class="mt-3 text-slate-400">
+                Обсудим ваши задачи и подберём оптимальное решение под ваши цели.
+              </p>
+            </div>
+
+            <div class="relative text-center">
+              <div class="step-number mx-auto flex h-14 w-14 items-center justify-center rounded-2xl text-xl font-bold text-white">3</div>
+              <h3 class="mt-6 text-lg font-semibold text-white">Начните работу</h3>
+              <p class="mt-3 text-slate-400">
+                Запускаем проект и сопровождаем на каждом этапе до достижения результата.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="cta" class="py-20 md:py-28">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="relative overflow-hidden rounded-3xl border border-indigo-500/30 bg-gradient-to-br from-indigo-600/20 via-[var(--color-surface-raised)] to-violet-600/20 p-10 text-center md:p-16">
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(99,102,241,0.15),transparent_60%)]"></div>
+            <div class="relative">
+              <h2 class="text-3xl font-bold text-white md:text-4xl">Готовы начать?</h2>
+              <p class="mx-auto mt-4 max-w-xl text-slate-300">
+                Оставьте заявку сегодня и получите бесплатную консультацию.
+                Замените эту ссылку на вашу форму, email или Telegram.
+              </p>
+              <a
+                href="mailto:hello@example.com"
+                class="btn-primary mt-8 inline-flex rounded-xl px-10 py-4 text-base font-semibold text-white"
+              >
+                Оставить заявку
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[var(--color-border)] bg-[var(--color-surface-raised)] py-10">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
+        <div class="flex items-center gap-2 text-sm text-slate-400">
+          <span class="flex h-7 w-7 items-center justify-center rounded-md bg-indigo-600 text-xs font-bold text-white">ВП</span>
+          <span>© 2026 Ваш Продукт. Все права защищены.</span>
+        </div>
+        <div class="flex gap-6 text-sm text-slate-500">
+          <a href="#" class="transition-colors hover:text-slate-300">Политика конфиденциальности</a>
+          <a href="#" class="transition-colors hover:text-slate-300">Контакты</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
