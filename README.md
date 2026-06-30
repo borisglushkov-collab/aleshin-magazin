@@ -35,18 +35,17 @@ npm run build
 
 ## Деплой на Vercel
 
-1. Создайте аккаунт на [github.com](https://github.com) и [vercel.com](https://vercel.com)
-2. Создайте публичный репозиторий на GitHub
-3. Загрузите код:
+### Быстрый способ (рекомендуется)
 
-```bash
-git remote add origin https://github.com/<ваш-логин>/my-landing.git
-git push -u origin main
+```powershell
+.\publish.ps1
 ```
 
-4. В Vercel: **Add New Project** → выберите репозиторий → **Deploy**
+Скрипт проведёт через вход в GitHub, создание репозитория и деплой на Vercel.
 
-После деплоя сайт будет доступен по адресу `https://my-landing.vercel.app` (или похожему).
+### Ручной способ
+
+Подробная инструкция — в файле [`DEPLOY.md`](DEPLOY.md).
 
 ## Структура проекта
 
