@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Dumplings">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2118"/>
+      <stop offset="100%" stop-color="#120f0c"/>
+    </linearGradient>
+    <radialGradient id="d" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#c9a66b"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="340" rx="180" ry="26" fill="#000" opacity="0.3"/>
+  <ellipse cx="180" cy="200" rx="70" ry="50" fill="url(#d)"/>
+  <ellipse cx="300" cy="165" rx="78" ry="56" fill="url(#d)"/>
+  <ellipse cx="420" cy="205" rx="68" ry="48" fill="url(#d)"/>
+  <ellipse cx="250" cy="265" rx="72" ry="52" fill="url(#d)"/>
+  <ellipse cx="370" cy="270" rx="64" ry="46" fill="url(#d)"/>
+</svg>

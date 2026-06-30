@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Stew">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d2518"/>
+      <stop offset="100%" stop-color="#1c1008"/>
+    </linearGradient>
+    <linearGradient id="can" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="340" rx="160" ry="24" fill="#000" opacity="0.35"/>
+  <rect x="210" y="90" width="180" height="220" rx="22" fill="url(#can)"/>
+  <rect x="230" y="68" width="140" height="36" rx="10" fill="#ea580c"/>
+  <rect x="245" y="130" width="110" height="14" rx="7" fill="#fdba74" opacity="0.8"/>
+  <rect x="245" y="160" width="110" height="14" rx="7" fill="#fdba74" opacity="0.55"/>
+  <rect x="245" y="190" width="110" height="14" rx="7" fill="#fdba74" opacity="0.35"/>
+  <rect x="222" y="110" width="24" height="170" rx="12" fill="#fff" opacity="0.12"/>
+</svg>

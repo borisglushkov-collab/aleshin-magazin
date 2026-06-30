@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Raspberry">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a0d24"/>
+      <stop offset="100%" stop-color="#1f0812"/>
+    </linearGradient>
+    <radialGradient id="b" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="170" cy="185" r="48" fill="url(#b)"/>
+  <circle cx="280" cy="145" r="54" fill="url(#b)"/>
+  <circle cx="400" cy="175" r="46" fill="url(#b)"/>
+  <circle cx="220" cy="255" r="50" fill="url(#b)"/>
+  <circle cx="340" cy="250" r="44" fill="url(#b)"/>
+  <circle cx="300" cy="200" r="40" fill="url(#b)"/>
+</svg>

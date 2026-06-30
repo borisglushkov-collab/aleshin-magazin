@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dumplings">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2118"/>
+      <stop offset="100%" stop-color="#15120e"/>
+    </linearGradient>
+    <radialGradient id="dumpling" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#d6b98d"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <ellipse cx="200" cy="330" rx="130" ry="22" fill="#000" opacity="0.3"/>
+  <ellipse cx="130" cy="210" rx="52" ry="38" fill="url(#dumpling)"/>
+  <ellipse cx="210" cy="175" rx="58" ry="42" fill="url(#dumpling)"/>
+  <ellipse cx="275" cy="225" rx="50" ry="36" fill="url(#dumpling)"/>
+  <ellipse cx="175" cy="255" rx="54" ry="40" fill="url(#dumpling)"/>
+  <ellipse cx="250" cy="285" rx="48" ry="34" fill="url(#dumpling)"/>
+  <path d="M130 195 Q130 170 155 168 Q180 170 180 195" fill="none" stroke="#b8956a" stroke-width="3"/>
+  <path d="M210 160 Q210 135 235 133 Q260 135 260 160" fill="none" stroke="#b8956a" stroke-width="3"/>
+  <path d="M275 210 Q275 188 298 186 Q321 188 321 210" fill="none" stroke="#b8956a" stroke-width="3"/>
+</svg>
